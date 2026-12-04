@@ -18,14 +18,12 @@ class Student {
     // default connstructor
     Student() {
     }
-
     Student(String n, int a, int rn, String c) {
         name = n;
         age = a;
         rollNumber = rn;
         college = c;
     }
-
     void markAttendance() { 
         System.out.println("Attendance marked for student " + name);
     }
