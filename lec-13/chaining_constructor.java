@@ -12,6 +12,8 @@ public class Demo3 {
         System.out.println(s1.college);
     }
 }
+
+
 // Constructor chaining
 class Student {
     String name; 
