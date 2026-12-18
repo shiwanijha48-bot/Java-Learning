@@ -14,9 +14,7 @@ class Student {
     int age; 
     int rollNumber;
     String college;
-
   
-    
     // default connstructor
     Student() {
     }
