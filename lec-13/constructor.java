@@ -6,6 +6,8 @@ public class Demo {
        s1.rollNumber = 101;
        s1.college = "IIT Guwahati"; 
        // Constructors --> To create an Object
+
+        
        System.out.println(s1.name);
        System.out.println(s1.age);
        System.out.println(s1.rollNumber);
